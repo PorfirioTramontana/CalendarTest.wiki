@@ -1,3 +1,4 @@
 Welcome to the CalendarTest wiki!
-[Test Valida](https://github.com/PorfirioTramontana/CalendarTest/wiki/TestValida)
+
+TestValida:
 [[https://github.com/PorfirioTramontana/CalendarTest/wiki/TestValida|TestValida]]
